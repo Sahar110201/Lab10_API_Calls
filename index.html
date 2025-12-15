@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab10_API_Calls</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <h1>API Calls</h1>
+    <button id="fetchBtn">Fetch data with fetch()</button>
+    <button id="xhrBtn">Fetch data with xhr</button>
+    <div id="data-displayed">Fetched data will be displayed here</div>
+    <form id="data-form">
+        <input type="text" id="title" placeholder="Title" required />
+        <input type="text" id="body" placeholder="Body" required />
+        <input type="number" id="postId" placeholder="Post ID to update" required />
+        <select id="method">
+            <option value="POST">Post</option>
+            <option value="PUT">Put</option>
+            </select>
+        <button type ="submit">Send Data</button>
+    </form>
+    <script src="script.js" defer></script>
+</body>
+</html>
